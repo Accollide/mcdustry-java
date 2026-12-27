@@ -1,4 +1,4 @@
-package example;
+package mc;
 
 import arc.*;
 import arc.util.*;
