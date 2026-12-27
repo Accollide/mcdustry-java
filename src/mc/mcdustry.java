@@ -8,7 +8,7 @@ import mindustry.ui.dialogs.*;
 
 public class mcdustry extends Mod{
 
-    public ExampleJavaMod(){
+    public mcdustry(){
         Log.info("Loaded ExampleJavaMod constructor.");
 
         //listen for game load event
