@@ -7,14 +7,14 @@ import mindustry.type.Item;
 public class mcItems {
     
     public static Item
-    item-cobblestone, item-planks;
+    item_ind0b_cobblestone, item_ind0a_planks;
 
     public static void load(){
 
-        item-cobblestone = new Item("cobblestone", Color.valueOf("e0b28d")){{
+        item_ind0b_cobblestone = new Item("cobblestone", Color.valueOf("e0b28d")){{
             cost = 1;
         }};
-        item-planks = new Item("planks", Color.valueOf("95abd9")){{
+        item_ind0a_planks = new Item("planks", Color.valueOf("95abd9")){{
             cost = 1.2f;
         }};
         
