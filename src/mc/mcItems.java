@@ -1,4 +1,4 @@
-package mc.content;
+package mc;
 
 import arc.graphics.Color;
 import arc.struct.Seq;
