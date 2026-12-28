@@ -25,7 +25,7 @@ public class mcItems {
             name: Cobblestone
             hardness: 0
             lowPriority: true
-            research: item-planks
+            research: item_planks
         }};
 
         item_arrow = new Item("item-arrow", Color.valueOf("95abd9")){{
@@ -38,10 +38,17 @@ public class mcItems {
 
         item_coal = new Item("item-coal", Color.valueOf("95abd9")){{
             cost = 1;
+            name: Coal
+flammability: 0.5
+hardness: 1
+research: item_cobblestone
         }};
 
         item_diamond = new Item("item-diamond", Color.valueOf("95abd9")){{
             cost = 1;
+            name: Diamond
+hardness: 4
+research: item_iron
         }};
 
         item_emerald = new Item("item-emerald", Color.valueOf("95abd9")){{
@@ -102,6 +109,9 @@ public class mcItems {
 
         item_raw_iron = new Item("item-raw-iron", Color.valueOf("95abd9")){{
             cost = 1;
+            name: Raw Iron
+hardness: 3
+research: item_coal
         }};
 
         item_redstone = new Item("item-redstone", Color.valueOf("95abd9")){{
